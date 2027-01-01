@@ -1,0 +1,15 @@
+{
+  "name": "@coven/build",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Puts a game together in dist/ from its page/ and the packages it depends on",
+  "bin": {
+    "game-build": "build.mjs",
+    "game-update": "update.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
