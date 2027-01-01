@@ -1,0 +1,16 @@
+{
+  "name": "@coven/wood",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "description": "Wood grain from noise, in seven kinds",
+  "page": [
+    "wood.js"
+  ],
+  "scripts": {
+    "test": "package-alone"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}
