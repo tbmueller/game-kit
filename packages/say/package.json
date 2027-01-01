@@ -1,0 +1,16 @@
+{
+  "name": "@coven/say",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "The line that talks to the player: messages that stay, and brief ones that go away by themselves",
+  "page": [
+    "say.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@coven/ink",
+  "version": "1.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "The small words of canvas drawing",
+  "page": [
+    "ink.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

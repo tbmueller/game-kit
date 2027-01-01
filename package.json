@@ -1,0 +1,31 @@
+{
+  "name": "game-kit",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "nx run-many -t test",
+    "example": "npm run build -w @coven/starter",
+    "new": "node packages/starter/new.mjs",
+    "release": "node release.mjs",
+    "graph": "nx graph",
+    "skills": "node link-skills.mjs",
+    "format": "prettier --write .",
+    "lint": "eslint ."
+  },
+  "prettier": "@coven/build/prettier.json",
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
+    "nx": "24.2.1",
+    "prettier": "3.10.3"
+  }
+}

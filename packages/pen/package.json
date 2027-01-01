@@ -1,0 +1,16 @@
+{
+  "name": "@coven/pen",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "description": "Shaded, outlined shapes as SVG text",
+  "page": [
+    "pen.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

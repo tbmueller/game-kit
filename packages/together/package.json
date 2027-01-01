@@ -1,0 +1,16 @@
+{
+  "name": "@coven/together",
+  "version": "1.1.2",
+  "private": true,
+  "license": "MIT",
+  "description": "One game for two friends on two devices: acts count at once, are sent, and played again on top of what comes back",
+  "page": [
+    "together.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

@@ -1,0 +1,19 @@
+# Real input through the browser: a finger, a mouse and keys. Everything else in dev/ makes its events up inside the page.
+document.getElementById("levels").focus()
+@keys return ["Enter"]
+return ["the list opens with the keyboard", document.getElementById("book").open]
+@keys return ["Escape"]
+return ["and Escape closes it", !document.getElementById("book").open]
+@finger return [mid("#levels")]
+return ["a finger opens it", document.getElementById("book").open]
+@finger return [mid("#close")]
+await S(4); window.was = Game.board; return ["and closes it", !document.getElementById("book").open]
+@finger return [mid("#taps button")]
+await until(() => Game.board !== was); sessionStorage.now = Game.board; return ["a finger makes a move", Game.board !== was]
+@mouse return [mid("#undo")]
+await until(() => Game.board === was); return ["a click takes it back", Game.board === was]
+document.querySelector("#taps button").focus()
+@keys return ["Enter"]
+await until(() => Game.board === sessionStorage.now); return ["a key makes it too", Game.board === sessionStorage.now]
+location.reload()
+return ["a reload goes on where it was", Game.level === 4 && Game.board === sessionStorage.now]

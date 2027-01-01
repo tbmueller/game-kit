@@ -1,0 +1,16 @@
+{
+  "name": "@coven/done",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "Which levels are finished, and how two devices' lists come together",
+  "page": [
+    "done.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

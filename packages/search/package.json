@@ -1,0 +1,16 @@
+{
+  "name": "@coven/search",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "Finds a way to finish a puzzle, for hints and to prove levels",
+  "page": [
+    "search.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

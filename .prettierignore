@@ -1,0 +1,5 @@
+dist
+.out
+.nx
+*.md
+*.py

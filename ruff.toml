@@ -1,0 +1,3 @@
+# for packages/pixel, the only Python here
+line-length = 100
+target-version = "py310"

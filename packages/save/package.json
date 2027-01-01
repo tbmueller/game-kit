@@ -1,0 +1,16 @@
+{
+  "name": "@coven/save",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "description": "Progress in the browser and in the Claude account, so it follows the player between devices",
+  "page": [
+    "save.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

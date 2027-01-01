@@ -1,0 +1,16 @@
+{
+  "name": "@coven/turns",
+  "version": "2.0.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Undo, start over and hints for any game",
+  "page": [
+    "turns.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

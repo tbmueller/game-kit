@@ -1,0 +1,16 @@
+{
+  "name": "@coven/kept",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "The half-done level, kept through a reload and between devices",
+  "page": [
+    "kept.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}

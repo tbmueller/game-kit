@@ -1,0 +1,6 @@
+await wait(400); return ["a new player writes nothing", writes === 0]
+await S(2); await wait(1000); return ["a change goes to the account", cloud().n === 2 && text("where").includes("Claude account"), text("where")]
+elsewhere({ n: 5, done: [1, 4], at: Date.now() }); await wait(50); return ["the other device got further", Game.level === 5]
+tap(0); await wait(1000); const half = cloud().half; return ["a half-done level goes to the account too", typeof half === "string" && JSON.parse(half).b === Game.board]
+const q = JSON.parse(cloud().half); elsewhere({ ...cloud(), half: JSON.stringify({ ...q, b: Logic.touch(q.b, 1), past: [...q.past, q.b] }), at: Date.now() + 1000 }); await wait(50); const w = writes; await wait(1000); return ["a move on the other device shows here, and nothing is written back", Game.board === Logic.touch(q.b, 1) && writes === w]
+for (let k = 0; k < 9 && !over(); k++) { press("hint"); tap(Game.hinted); } await wait(1000); elsewhere({ n: 2, done: [1, 2, 3, 4], at: Date.now() + 2000 }); await wait(1000); return ["levels finished on either device are finished on both", cloud().done.join() === "1,2,3,4,5" && Game.level === 2, cloud().done]
