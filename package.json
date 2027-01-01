@@ -1,0 +1,16 @@
+{
+  "name": "@coven/squares",
+  "version": "1.0.3",
+  "private": true,
+  "license": "MIT",
+  "description": "The round-cornered outline of a shape made of squares",
+  "page": [
+    "squares.js"
+  ],
+  "scripts": {
+    "test": "package-alone && node --test"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}
