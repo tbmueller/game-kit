@@ -1,0 +1,11 @@
+{
+  "name": "@coven/bake",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Makes a game's levels over several processors at once",
+  "scripts": {
+    "test": "node --test"
+  }
+}
