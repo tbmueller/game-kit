@@ -1,0 +1,19 @@
+{
+  "name": "@coven/testing",
+  "version": "3.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Plays a page in headless Chrome and Firefox, with real mouse and finger, films it, and runs a game's checks side by side",
+  "bin": {
+    "game-checks": "checks.mjs",
+    "game-speed": "speed.mjs",
+    "game-shot": "shot.mjs",
+    "package-alone": "alone.mjs",
+    "game-firefox": "firefox.mjs",
+    "game-sheet": "sheet.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
