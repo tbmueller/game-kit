@@ -1,0 +1,16 @@
+{
+  "name": "@coven/book",
+  "version": "1.0.2",
+  "private": true,
+  "license": "MIT",
+  "description": "The list of levels in a dialog",
+  "page": [
+    "book.js"
+  ],
+  "scripts": {
+    "test": "package-alone"
+  },
+  "devDependencies": {
+    "@coven/testing": "^3.0.0"
+  }
+}
