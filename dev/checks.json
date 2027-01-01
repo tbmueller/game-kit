@@ -1,0 +1,22 @@
+{
+  "node": ["dev/rules.mjs"],
+  "page": [
+    {
+      "steps": "dev/hand.txt",
+      "size": ["390x844", "1440x900"],
+      "inject": ["steps.js", "dev/help.js"]
+    },
+    {
+      "steps": "dev/play.txt",
+      "size": ["390x844", "360x600", "740x360", "1440x900"],
+      "inject": ["steps.js", "dev/help.js"]
+    },
+    {
+      "steps": "dev/play.txt",
+      "size": "390x844",
+      "calm": true,
+      "inject": ["steps.js", "dev/help.js"]
+    },
+    { "steps": "dev/saving.txt", "inject": ["account.js", "steps.js", "dev/help.js"] }
+  ]
+}

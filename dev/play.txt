@@ -1,0 +1,9 @@
+return ["level 1 opens, nothing to undo", Game.level === 1 && document.getElementById("undo").disabled] || start
+return ["nothing sticks out, everything is big enough, nothing overlaps", !outside("button").length && !small("button").length && !crowded("button").length, outside("button"), small("button"), crowded("button")]
+await S(4); tap(0); const b = Game.board; press("undo"); return ["a move, and undo", b !== Game.board && document.getElementById("undo").disabled]
+tap(0); tap(1); press("hint"); return ["a hint points at one", !over() && Game.hinted !== null, text("say")]
+location.reload()
+return ["a reload goes on where you were", Game.level === 4 && !document.getElementById("undo").disabled]
+for (let k = 0; k < 9 && !over(); k++) { press("hint"); tap(Game.hinted); } return ["hints alone finish it", over()] || won
+press("next"); return ["on to the next", Game.level === 5 && saved("my-game").done.join() === "4" && !over()]
+press("levels"); await wait(50); return ["the list opens at this level", document.activeElement.textContent === "5"] || levels

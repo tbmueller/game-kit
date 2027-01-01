@@ -1,0 +1,25 @@
+{
+  "name": "@coven/starter",
+  "version": "1.5.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A small working game to start from",
+  "scripts": {
+    "build": "game-build",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@coven/save": "^1.0.0",
+    "@coven/turns": "^2.0.0",
+    "@coven/kept": "^1.0.0",
+    "@coven/book": "^1.0.0",
+    "@coven/loop": "^1.0.0",
+    "@coven/say": "^1.0.0",
+    "@coven/done": "^1.0.0",
+    "@coven/ink": "^1.2.0"
+  },
+  "devDependencies": {
+    "@coven/build": "^1.0.0",
+    "@coven/testing": "^3.0.0"
+  }
+}
