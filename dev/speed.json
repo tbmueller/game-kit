@@ -1,0 +1,43 @@
+{
+  "inject": ["steps.js", "dev/help.js"],
+  "ready": "!!window.Game",
+  "limits": {
+    "files": 16,
+    "kb": 16,
+    "paint": 250,
+    "ready": 550,
+    "again": 200,
+    "biggest": 8,
+    "all": 50
+  },
+  "actions": [
+    {
+      "name": "a move",
+      "first": "await S(4)",
+      "do": "tap(0)",
+      "until": "!document.getElementById('undo').disabled",
+      "answers": 80,
+      "blocks": 80,
+      "takes": 80,
+      "jerks": 1,
+      "memory": 7
+    },
+    {
+      "name": "open the list of levels",
+      "do": "press('levels')",
+      "until": "document.getElementById('book').open",
+      "answers": 80,
+      "blocks": 80,
+      "takes": 80,
+      "jerks": 1,
+      "memory": 7
+    }
+  ],
+  "rounds": {
+    "times": 20,
+    "do": "await S(4); tap(0); press('hint'); press('undo')",
+    "nodes": 5,
+    "listeners": 2,
+    "heap": 1
+  }
+}
